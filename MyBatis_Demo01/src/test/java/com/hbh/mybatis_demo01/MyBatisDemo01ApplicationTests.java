@@ -19,6 +19,7 @@ class MyBatisDemo01ApplicationTests {
         List<User> userList=userMapper.findAll();
         userList.forEach(System.out::println);
         System.out.println("我现在多加了一句输出语句");
+        System.out.println("我现在又多输出了一句话");
     }
     @Test
     public void testDelete()
